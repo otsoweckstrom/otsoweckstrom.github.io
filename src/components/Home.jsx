@@ -49,7 +49,7 @@ const HomePage = () => {
       </div>
       <div className='socials'>
         <a
-          href='https://www.linkedin.com/in/otso-weckstr%C3%B6m/'
+          href='https://www.linkedin.com/in/otso-weckstrom/'
           target='_blank'
           rel='noopener noreferrer'
         >
